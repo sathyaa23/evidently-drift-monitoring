@@ -1,0 +1,8 @@
+# Runs the monitoring job once. The reports folder is shared with the host,
+# so the HTML reports can be opened in a browser afterwards.
+services:
+  monitor:
+    build: .
+    image: drift-monitor:v1
+    volumes:
+      - ./reports:/app/reports
